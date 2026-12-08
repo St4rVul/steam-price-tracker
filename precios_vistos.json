@@ -4,14 +4,14 @@
     "last_discount": 100,
     "last_notification": "",
     "name": "Destiny 2 (Base)",
-    "last_checked": "2026-12-07T18:10:39.568627"
+    "last_checked": "2026-12-08T09:26:46.904868"
   },
   "1090150": {
     "last_price": 3350000,
     "last_discount": 0,
     "last_notification": "2026-11-18T00:22:43.119542",
     "name": "Destiny 2: Forsaken Pack",
-    "last_checked": "2026-12-07T18:10:41.880500"
+    "last_checked": "2026-12-08T09:26:49.146214"
   },
   "3205620": {
     "last_price": 20100000,
@@ -25,13 +25,13 @@
     "last_discount": 100,
     "last_notification": "2025-12-28T19:30:32.212715",
     "name": "Apex Legends",
-    "last_checked": "2026-12-07T18:10:44.431773"
+    "last_checked": "2026-12-08T09:26:51.643875"
   },
   "292030": {
     "last_price": 5960000,
     "last_discount": 60,
     "last_notification": "2026-11-27T01:24:08.325719",
     "name": "The Witcher 3: Wild Hunt",
-    "last_checked": "2026-12-07T18:10:46.699162"
+    "last_checked": "2026-12-08T09:26:53.899681"
   }
 }
